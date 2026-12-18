@@ -1,0 +1,4 @@
+,RMSE,MAE,MAPE_%
+Linear Regression,1221.51,913.35,2.33
+Random Forest,3467.35,3046.35,7.52
+Naive (last year),4299.74,4094.76,10.35
